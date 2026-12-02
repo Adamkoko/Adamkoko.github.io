@@ -1,0 +1,282 @@
+/*
+  ITD110 Zen Garden Project
+  Your name:
+  Your design concept (one sentence):
+
+  All of your CSS goes in this file.
+*/
+
+/* ITD110 Zen Garden Project
+Your name: Adam Kodad
+Your design concept: Modern Arlington Tech website.
+*/
+
+/* Main colors:
+   Navy: #10243a
+   Teal: #16a6a1
+   White: #ffffff
+   Light gray: #f2f5f7
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f5f7;
+    color: #10243a;
+    display: grid;
+    grid-template-areas:
+        "header"
+        "main"
+        "footer";
+}
+
+#disclaimer {
+    background: #fff3cd;
+    padding: 12px;
+    text-align: center;
+}
+
+#site-header {
+    grid-area: header;
+    background: #10243a;
+    color: white;
+}
+
+#utility-nav ul,
+#main-nav ul,
+#footer-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#utility-nav ul {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    padding: 15px;
+    background: #091827;
+}
+
+#branding {
+    text-align: center;
+    padding: 20px;
+}
+
+#logo img {
+    max-width: 250px;
+}
+
+#main-nav .menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+#main-nav a {
+    display: block;
+    padding: 18px;
+    color: white;
+    text-decoration: none;
+}
+
+#main-nav a:hover {
+    background: #16a6a1;
+}
+
+.menu-item {
+    position: relative;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    background: #10243a;
+    min-width: 230px;
+    z-index: 10;
+}
+
+.menu-item:hover .submenu,
+.menu-item:focus-within .submenu {
+    display: block;
+}
+
+#main {
+    grid-area: main;
+}
+
+#hero {
+    position: relative;
+    min-height: 400px;
+    background: #10243a;
+    color: white;
+}
+
+.hero-image {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    opacity: 0.5;
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+    max-width: 600px;
+}
+
+.hero-text h1 {
+    font-size: 2.5rem;
+}
+
+.button {
+    display: inline-block;
+    background: #16a6a1;
+    color: white;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+#news,
+#events,
+#quick-links {
+    padding: 40px 7%;
+}
+
+h2 {
+    color: #10243a;
+    border-bottom: 3px solid #16a6a1;
+    padding-bottom: 10px;
+}
+
+.card-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px #00000015;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card a {
+    color: #10243a;
+}
+
+.date {
+    color: #16a6a1;
+}
+
+.event-list,
+.quick-link-list {
+    list-style: none;
+    padding: 0;
+}
+
+.event {
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-left: 5px solid #16a6a1;
+}
+
+.quick-link-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.quick-link-list a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: white;
+    padding: 18px;
+    text-decoration: none;
+    color: #10243a;
+    border-radius: 6px;
+}
+/* Instagram logo size */
+#social {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+#social img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+.quick-link-list img {
+    width: 30px;
+}
+
+#site-footer {
+    grid-area: footer;
+    background: #10243a;
+    color: white;
+    padding: 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+#site-footer h2 {
+    color: white;
+}
+
+#site-footer a {
+    color: #65d8d0;
+}
+
+#footer-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+#legal {
+    grid-column: 1 / -1;
+}
+
+/* Phone screens */
+@media (max-width: 600px) {
+    #utility-nav ul,
+    #main-nav .menu {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .submenu {
+        position: static;
+    }
+
+    .card-list,
+    .quick-link-list {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-text h1 {
+        font-size: 1.7rem;
+    }
+
+    #site-footer {
+        grid-template-columns: 1fr;
+    }
+}
