@@ -212,7 +212,18 @@ h2 {
     color: #10243a;
     border-radius: 6px;
 }
+/* Instagram logo size */
+#social {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
 
+#social img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
 .quick-link-list img {
     width: 30px;
 }
@@ -226,7 +237,6 @@ h2 {
     grid-template-columns: 1fr 1fr;
     gap: 30px;
 }
-
 #site-footer h2 {
     color: white;
 }
