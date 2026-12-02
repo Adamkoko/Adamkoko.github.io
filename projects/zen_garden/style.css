@@ -224,6 +224,14 @@ h2 {
     height: 35px;
     object-fit: contain;
 }
+#social a:hover {
+    transform: translateX(10px);
+}
+
+#social a {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
 .quick-link-list img {
     width: 30px;
 }
