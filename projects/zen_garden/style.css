@@ -223,6 +223,7 @@ h2 {
     width: 35px;
     height: 35px;
     object-fit: contain;
+	bottom: 20px;
 }
 #social a:hover {
     transform: translateX(10px);
